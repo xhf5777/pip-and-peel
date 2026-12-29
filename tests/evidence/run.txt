@@ -1,0 +1,15 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+R1-R3  Shuffle, refund, undo and boundaries  checks=34  failed=0
+R4-R5  Failure, last shift, swap and reset  checks=52  failed=0
+books=604  prints=14899  recycles=3585  face counts=[5845, 3109, 2453, 633, 591, 1051, 631, 308, 278]
+R1-R5  Independent print by print replay  checks=88827  failed=0
+R5  Input, loss and overlays  checks=94543  failed=0
+keys  [[36, 3, 6], [47, 4, 9], [56, 3, 9]]
+R2-R5  Keys  checks=115487  failed=0
+mouse  [[36, 3, 6], [47, 4, 9], [56, 3, 9]]
+R2-R5  Mouse  checks=136501  failed=0
+touch events  [[36, 3, 6], [47, 4, 9], [56, 3, 9]]
+R2-R5  Touch  checks=157515  failed=0
+frames=239  fields=1961  labels=8040  events=252
+groups=7 checks=157515 failed=0

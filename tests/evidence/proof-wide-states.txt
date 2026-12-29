@@ -1,0 +1,7 @@
+["start", "wide", (844, 390), 412, 0]
+["focus", "wide", (844, 390), 412, 0]
+["select", "wide", (844, 390), 412, 3]
+["next", "wide", (844, 390), 413, 0]
+["first", "wide", (844, 390), 413, 1]
+["fourth", "wide", (844, 390), 412, 4]
+frames [["start", 0], ["focus", 0], ["select", 0], ["next", 0], ["first", 0], ["fourth", 0]]

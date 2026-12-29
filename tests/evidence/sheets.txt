@@ -1,0 +1,12 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+Window (1440, 900)  sheet (1280, 800)  state visits=312
+Window (390, 844)  sheet (390, 844)  state visits=312
+Window (844, 390)  sheet (844, 390)  state visits=312
+Window (390, 720)  sheet (390, 720)  state visits=312
+Window (390, 900)  sheet (390, 900)  state visits=312
+Window (760, 390)  sheet (760, 390)  state visits=312
+Window (900, 390)  sheet (900, 390)  state visits=312
+Routes=28  visits=2184  touch actions=2100  targets=16933
+Labels=63754  distinct text and point size pairs=758  faces=9
+checks=230276  failed=0

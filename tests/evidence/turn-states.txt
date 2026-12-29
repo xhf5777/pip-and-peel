@@ -1,0 +1,6 @@
+["down", "tall", (390, 844), "", "play", 1, 1, 0, 3, 3, []]
+["landscape", "wide", (844, 390), "", "play", 1, 1, 0, 3, 3, []]
+["next_block", "wide", (844, 390), "", "play", 1, 1, 7, 1, 4, []]
+["portrait", "tall", (390, 844), "", "play", 1, 1, 7, 1, 4, []]
+["printed", "tall", (390, 844), "", "play", 1, 1, 12, 0, 0, []]
+frames [["down", 0], ["landscape", 0], ["next_block", 0], ["portrait", 0], ["printed", 0]]

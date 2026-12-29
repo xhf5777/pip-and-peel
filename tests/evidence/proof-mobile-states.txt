@@ -1,0 +1,7 @@
+["start", "tall", (390, 844), 412, 0]
+["focus", "tall", (390, 844), 412, 0]
+["select", "tall", (390, 844), 412, 3]
+["next", "tall", (390, 844), 413, 0]
+["first", "tall", (390, 844), 413, 1]
+["fourth", "tall", (390, 844), 412, 4]
+frames [["start", 30], ["focus", 47], ["select", 78], ["next", 106], ["first", 132], ["fourth", 161]]
